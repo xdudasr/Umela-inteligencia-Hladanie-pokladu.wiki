@@ -1,0 +1,1 @@
+Úlohou je nájsť najlepšieho jedinca, ktorý nájde všetky poklady na mapke. Každý jedinec ma 64 génov ktoré spracúva virtuálny stroj.  Program vypíše prvé nájdené riešenie. V prípade, že nenájdete riešenie, vypíše zatiaľ najlepšieho nájdeného jedinca . 
